@@ -1,7 +1,13 @@
 # Krikbuzz Live
 
 A mobile-first, real-time cricket match centre with a continuously running demo match, ordered ball events, WebSocket replay, predictions, leaderboard, fan chat and grounded match Q&A.
+# Krikbuzz Live 🏏
 
+**Live Website:** https://krikbuzz-live-client-elbj.onrender.com
+
+**GitHub Repository:** https://github.com/mrrishi0234/krikbuzz-live
+
+A real-time cricket match centre featuring live scores, ball-by-ball updates, AI-powered match insights, predictions, leaderboard, and fan chat.
 ## Stack
 - React + Vite frontend
 - Node.js + Express API
